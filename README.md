@@ -4,16 +4,10 @@
 
 Extract/Dump full app data folder to a zip file without root access using Shizuku.
 
-## How it works
-1. **Select any debuggable app** from your device
-2. **Choose export folder** to save the data
-3. **Dump app data** into a ZIP file
-
 ## Requirements
 
 - [Shizuku](https://github.com/RikkaApps/Shizuku) installed and running
 - Debuggable apps
-
 
 ## Screenshots  
 
@@ -22,8 +16,6 @@ Extract/Dump full app data folder to a zip file without root access using Shizuk
   <img src="https://github.com/Syntaxerr101/datadumper/blob/main/2.png" width="46%" />  
 </p>  
 <p align="center">
- 
-
 
 ## Setup
 
